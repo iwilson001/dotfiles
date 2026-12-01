@@ -74,3 +74,7 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 # pnpm end
+
+# system
+alias packages-install="$HOME/repos/dotfiles/operating-system/install/packages.sh"
+alias packages-list="$HOME/repos/dotfiles/operating-system/install/list-packages.sh"
