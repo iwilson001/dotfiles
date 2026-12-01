@@ -1,0 +1,43 @@
+# === Base System ===
+base
+linux
+linux-firmware
+intel-ucode          # CPU microcode updates
+sudo
+systemd
+
+# === Filesystem & Encryption ===
+btrfs-progs
+cryptsetup           # LUKS2 disk encryption
+mkinitcpio           # Initramfs and UKI generation
+
+# === Networking ===
+networkmanager
+
+# === Graphics ===
+mesa                 # OpenGL drivers
+vulkan-intel         # Intel Vulkan support
+
+# === Desktop Environment === 
+hyprland             # Wayland compositor
+noctalia             # Desktop shell
+xdg-desktop-portal-gtk
+xdg-desktop-portal-hyprland
+wl-clipboard
+
+# === Audio ===
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+sof-firmware         # Intel audio DSP firmware
+alsa-utils
+pipewire-jack
+playerctl
+
+# === Fonts ===
+noto-fonts
+noto-fonts-cjk       # Japanese/CJK characters
+noto-fonts-emoji
+ttf-jetbrains-mono-nerd
+noto-fonts-extra

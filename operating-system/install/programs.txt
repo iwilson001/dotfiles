@@ -1,0 +1,35 @@
+# === Terminal & Shell ===
+ghostty
+zsh
+tmux
+
+# === CLI Utilities ===
+bat
+fd
+fzf
+ripgrep
+git-delta
+unzip
+btop
+
+# === Development ===
+git
+lazygit
+neovim
+base-devel           # GCC, make, build tools
+nodejs               # Required for Mason/npm tooling
+npm
+stylua               # Lua formatter
+man-db
+man-pages
+mise
+stow
+tree-sitter-cli
+
+# === Applications ===
+firefox
+spotify-launcher
+
+# === SSH ===
+keychain
+openssh
