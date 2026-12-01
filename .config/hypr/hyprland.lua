@@ -5,9 +5,10 @@
 -- exec-once = /usr/lib/polkit-kde-authentication-agent-1
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("waybar")
-	hl.exec_cmd("hyprpaper")
-	hl.exec_cmd("hyprsunset")
+	hl.exec_cmd("noctalia")
+	hl.exec_cmd("ghostty", { workspace = "2 silent" })
+	hl.exec_cmd("firefox", { workspace = "3 silent" })
+	hl.exec_cmd("spotify-launcher", { workspace = "4 silent" })
 end)
 
 require("modules.env")
@@ -16,6 +17,7 @@ require("modules.general")
 require("modules.input")
 require("modules.rules")
 require("modules.binds")
+require("modules.workspaces")
 
 -- TODO
 -- ###################

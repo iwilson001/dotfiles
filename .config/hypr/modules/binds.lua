@@ -1,18 +1,6 @@
 local mainMod = "SUPER"
 local terminal = "ghostty"
 local fileManager = "dolphin"
-local menu = "wmenu-run -b -i -f 'JetBrainsMono NL Nerd Font 11.5' -l 25 -p 'program: ' -N "
-	.. os.getenv("COLOR_SCHEME_BACKGROUND")
-	.. " -n "
-	.. os.getenv("COLOR_SCHEME_FOREGROUND")
-	.. " -m "
-	.. os.getenv("COLOR_SCHEME_FOREGROUND")
-	.. " -s "
-	.. os.getenv("COLOR_SCHEME_FOREGROUND")
-	.. " -M "
-	.. os.getenv("COLOR_SCHEME_YELLOW")
-	.. " -S "
-	.. os.getenv("COLOR_SCHEME_YELLOW")
 
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
 
@@ -28,10 +16,6 @@ hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
-
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
-
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
 
 hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
@@ -74,3 +58,7 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
+
+local ipc = "noctalia msg "
+hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd(ipc .. "session lock"))

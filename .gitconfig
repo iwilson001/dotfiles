@@ -6,4 +6,4 @@
 	email = ian@ianmwilson.com
 	name = ian
 [core]
-	editor = vim
+	editor = nvim

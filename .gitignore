@@ -1,3 +1,8 @@
 private
 *.spl
 .config/tmux/plugins/*
+mozilla
+spotify
+dconf
+lazygit
+pulse
