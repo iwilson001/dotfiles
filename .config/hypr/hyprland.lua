@@ -9,6 +9,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("ghostty", { workspace = "2 silent" })
 	hl.exec_cmd("firefox", { workspace = "3 silent" })
 	hl.exec_cmd("spotify-launcher", { workspace = "4 silent" })
+	hl.exec_cmd("bitwarden", { workspace = "5 silent" })
 end)
 
 require("modules.env")

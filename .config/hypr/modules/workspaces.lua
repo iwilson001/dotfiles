@@ -13,6 +13,6 @@ for i = 2, 10 do
 		workspace = tostring(i),
 		monitor = external,
 		default = i == 2,
-		persistent = i <= 4,
+		persistent = i <= 5,
 	})
 end
