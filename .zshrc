@@ -1,4 +1,4 @@
-eval "$(keychain add --eval --immediate ~/.ssh/archian-2026-01-21)"
+export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"
 
 ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 
