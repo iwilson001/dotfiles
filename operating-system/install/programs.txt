@@ -2,6 +2,7 @@
 ghostty
 zsh
 tmux
+less
 
 # === CLI Utilities ===
 bat
@@ -29,6 +30,7 @@ tree-sitter-cli
 # === Applications ===
 firefox
 spotify-launcher
+bitwarden
 
 # === SSH ===
 openssh
