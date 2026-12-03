@@ -7,3 +7,10 @@ dconf
 lazygit
 pulse
 Bitwarden
+
+# pi
+auth.json
+models-store.json
+.pi/agent/sessions
+.pi/agent/install
+.pi/agent/bin
