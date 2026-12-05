@@ -41,3 +41,7 @@ noto-fonts-cjk       # Japanese/CJK characters
 noto-fonts-emoji
 ttf-jetbrains-mono-nerd
 noto-fonts-extra
+
+# Power and battery management
+upower                 # Battery monitoring and Noctalia integration
+power-profiles-daemon  # System performance and power profiles
