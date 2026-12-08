@@ -43,5 +43,5 @@ ttf-jetbrains-mono-nerd
 noto-fonts-extra
 
 # Power and battery management
-upower                 # Battery monitoring and Noctalia integration
-power-profiles-daemon  # System performance and power profiles
+upower                 # Battery & peripheral monitoring
+power-profiles-daemon  # System-wide power profiles
