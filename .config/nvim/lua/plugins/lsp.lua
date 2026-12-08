@@ -13,7 +13,7 @@ return {
 			"mason-org/mason.nvim",
 			"neovim/nvim-lspconfig",
 		},
-		opts = {},
+		opts = { automatic_enable = { exclude = { "ts_ls" } } },
 	},
 	{
 		"WhoIsSethDaniel/mason-tool-installer.nvim",
@@ -23,7 +23,7 @@ return {
 				ensure_installed = {
 					"lua_ls",
 					"cssls",
-					"ts_ls",
+					"tsc",
 					"stylua",
 					"svelte",
 					"rust_analyzer",

@@ -11,7 +11,7 @@ vim.lsp.config("jsonls", {
 vim.lsp.enable({
 	"lua_ls",
 	"cssls",
-	"ts_ls",
+	"tsc",
 	"stylua",
 	"svelte",
 	"yamlls",
