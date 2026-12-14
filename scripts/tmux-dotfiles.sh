@@ -12,3 +12,6 @@ tmux send-keys -t $SESSION:root.2 "cd $ROOT" C-m
 
 tmux new-window -t $SESSION -n vim
 tmux send-keys -t $SESSION:vim "cd $ROOT" C-m
+
+tmux new-window -t $SESSION -n ai
+tmux send-keys -t $SESSION:ai "cd $ROOT" C-m
