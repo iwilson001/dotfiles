@@ -1,16 +1,13 @@
--- Native package scripts have been sourced; configure plugins before the
--- initial buffer is opened. Tree-sitter Context's defaults run before ours.
-require("plugins.autocomplete")
-require("plugins.find-and-replace")
-require("plugins.format-and-lint")
-require("plugins.fzf-lua")
-require("plugins.git")
-
+-- Package startup scripts have run, but the initial buffer hasn't opened yet.
+require("completion")
+require("replace")
+require("format")
+require("search")
+require("git")
 require("lsp")
-
-require("plugins.lsp")
-require("plugins.markdown")
-require("plugins.status-line")
-require("plugins.text-editing")
-require("plugins.tmux-navigation")
-require("plugins.tree-sitter")
+require("markdown")
+require("statusline")
+require("editing")
+require("tmux-navigation")
+-- Tree-sitter Context's defaults must run before our setup.
+require("treesitter")
