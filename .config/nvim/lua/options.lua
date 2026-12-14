@@ -66,8 +66,11 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 
 local map = vim.keymap.set
 
--- clear highlights on search on <Esc> when in normal mode
-map("n", "<Esc>", "<cmd>nohlsearch<CR>")
+local multicursor_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+map("n", "<Esc>", function()
+	vim.api.nvim_buf_clear_namespace(0, multicursor_ns, 0, -1)
+	vim.cmd.nohlsearch()
+end, { desc = "Clear multicursors and search highlights" })
 
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
@@ -75,9 +78,6 @@ vim.g.maplocalleader = "\\"
 -- very magic search by default
 map({ "n", "x", "o" }, "/", "/\\v")
 map({ "n", "x", "o" }, "?", "?\\v")
-
--- clear highlights on search on <Esc> when in normal mode
-map("n", "<Esc>", "<cmd>nohlsearch<CR>")
 
 vim.api.nvim_create_autocmd("FileType", {
 	-- c – auto-wrap comments using textwidth
