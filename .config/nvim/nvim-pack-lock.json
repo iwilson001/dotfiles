@@ -1,0 +1,134 @@
+{
+  "plugins": {
+    "blink.cmp": {
+      "rev": "78336bc89ee5365633bcf754d93df01678b5c08f",
+      "src": "https://github.com/saghen/blink.cmp.git",
+      "version": "'78336bc89ee5365633bcf754d93df01678b5c08f'"
+    },
+    "conform.nvim": {
+      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "src": "https://github.com/stevearc/conform.nvim.git",
+      "version": "'016802de402556da54c36bd7359b441266b01cdd'"
+    },
+    "fzf-lua": {
+      "rev": "22f0bbd3140a8a3b34fec75e5a640513ca6d4ce3",
+      "src": "https://github.com/ibhagwan/fzf-lua.git",
+      "version": "'22f0bbd3140a8a3b34fec75e5a640513ca6d4ce3'"
+    },
+    "gitsigns.nvim": {
+      "rev": "ef707fb93301a9b856f36eae4c8f56f5b988a794",
+      "src": "https://github.com/lewis6991/gitsigns.nvim.git",
+      "version": "'ef707fb93301a9b856f36eae4c8f56f5b988a794'"
+    },
+    "grug-far.nvim": {
+      "rev": "91b7e58b6ffc6ddad5acb7a7c1df21257724449e",
+      "src": "https://github.com/MagicDuck/grug-far.nvim.git",
+      "version": "'91b7e58b6ffc6ddad5acb7a7c1df21257724449e'"
+    },
+    "gruvbox.nvim": {
+      "rev": "48262cda6a8a921b159c8ec3e21b48ccd870b7b2",
+      "src": "https://github.com/ellisonleao/gruvbox.nvim.git",
+      "version": "'48262cda6a8a921b159c8ec3e21b48ccd870b7b2'"
+    },
+    "kitehost.nvim": {
+      "rev": "4cb5c94a84cc653e0b32e0c9aed95465a36fc94d",
+      "src": "https://github.com/selimacerbas/kitehost.nvim.git",
+      "version": "'4cb5c94a84cc653e0b32e0c9aed95465a36fc94d'"
+    },
+    "lualine.nvim": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim.git",
+      "version": "'221ce6b2d999187044529f49da6554a92f740a96'"
+    },
+    "mason-lspconfig.nvim": {
+      "rev": "55eceab8975036ac43a4176cbfe0d4bf1ddae93f",
+      "src": "https://github.com/mason-org/mason-lspconfig.nvim.git",
+      "version": "'55eceab8975036ac43a4176cbfe0d4bf1ddae93f'"
+    },
+    "mason-tool-installer.nvim": {
+      "rev": "443f1ef8b5e6bf47045cb2217b6f748a223cf7dc",
+      "src": "https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim.git",
+      "version": "'443f1ef8b5e6bf47045cb2217b6f748a223cf7dc'"
+    },
+    "mason.nvim": {
+      "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+      "src": "https://github.com/mason-org/mason.nvim.git",
+      "version": "'2a6940af80375532e5e9e7c1f2fc6319a1b7a69d'"
+    },
+    "mdkite.nvim": {
+      "rev": "dded03dc6cce87364b48260b2ffbace575a6add7",
+      "src": "https://github.com/selimacerbas/mdkite.nvim.git",
+      "version": "'dded03dc6cce87364b48260b2ffbace575a6add7'"
+    },
+    "mini.icons": {
+      "rev": "eab3e692d796d78ea6ffc978d8a380ff26fcf4e3",
+      "src": "https://github.com/nvim-mini/mini.icons.git",
+      "version": "'eab3e692d796d78ea6ffc978d8a380ff26fcf4e3'"
+    },
+    "mini.pairs": {
+      "rev": "4a014143fcb4e9df26198ccb3ecff3b9e77a048c",
+      "src": "https://github.com/nvim-mini/mini.pairs.git",
+      "version": "'4a014143fcb4e9df26198ccb3ecff3b9e77a048c'"
+    },
+    "mini.surround": {
+      "rev": "580e4cb98c5900d9fe743865fb5a5b2178b4ab18",
+      "src": "https://github.com/nvim-mini/mini.surround.git",
+      "version": "'580e4cb98c5900d9fe743865fb5a5b2178b4ab18'"
+    },
+    "nvim-lint": {
+      "rev": "52107ce2076a27a285af781248e2c59bad817cd0",
+      "src": "https://github.com/mfussenegger/nvim-lint.git",
+      "version": "'52107ce2076a27a285af781248e2c59bad817cd0'"
+    },
+    "nvim-lsp-file-operations": {
+      "rev": "a7ac3f9c828c12ec022551a757217759c0d7f97c",
+      "src": "https://github.com/antosha417/nvim-lsp-file-operations.git",
+      "version": "'a7ac3f9c828c12ec022551a757217759c0d7f97c'"
+    },
+    "nvim-lspconfig": {
+      "rev": "993d048db0d83d8e8ba3f9cb376456321acdcce3",
+      "src": "https://github.com/neovim/nvim-lspconfig.git",
+      "version": "'993d048db0d83d8e8ba3f9cb376456321acdcce3'"
+    },
+    "nvim-tmux-navigation": {
+      "rev": "4898c98702954439233fdaf764c39636681e2861",
+      "src": "https://github.com/alexghergh/nvim-tmux-navigation.git",
+      "version": "'4898c98702954439233fdaf764c39636681e2861'"
+    },
+    "nvim-treesitter": {
+      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter.git",
+      "version": "'19bdfc04f40ed2ccb3340591d125f759b0406875'"
+    },
+    "nvim-treesitter-context": {
+      "rev": "8decd73460d26ef0a0befb745d022dd1fc2c38b8",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter-context.git",
+      "version": "'8decd73460d26ef0a0befb745d022dd1fc2c38b8'"
+    },
+    "nvim-ufo": {
+      "rev": "ab3eb124062422d276fae49e0dd63b3ad1062cfc",
+      "src": "https://github.com/kevinhwang91/nvim-ufo.git",
+      "version": "'ab3eb124062422d276fae49e0dd63b3ad1062cfc'"
+    },
+    "nvim-web-devicons": {
+      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "src": "https://github.com/nvim-tree/nvim-web-devicons.git",
+      "version": "'0dc0cfb0c6858041174a53c7aa4adaf65e994b3c'"
+    },
+    "oil.nvim": {
+      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
+      "src": "https://github.com/stevearc/oil.nvim.git",
+      "version": "'d3733d933833a0e59b813ecec99341527adf0c28'"
+    },
+    "promise-async": {
+      "rev": "119e8961014c9bfaf1487bf3c2a393d254f337e2",
+      "src": "https://github.com/kevinhwang91/promise-async.git",
+      "version": "'119e8961014c9bfaf1487bf3c2a393d254f337e2'"
+    },
+    "ts-comments.nvim": {
+      "rev": "a59d6092213447450191122c9346f309161504cb",
+      "src": "https://github.com/folke/ts-comments.nvim.git",
+      "version": "'a59d6092213447450191122c9346f309161504cb'"
+    }
+  }
+}
