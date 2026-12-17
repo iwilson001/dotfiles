@@ -1,0 +1,5 @@
+git:
+  diffRenderers:
+    - colorArg: always
+      command: delta --dark --paging=never --line-numbers --width={{width}} --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
+  skipHookPrefixes: []
