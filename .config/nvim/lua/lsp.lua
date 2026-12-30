@@ -20,7 +20,12 @@ vim.lsp.config("jsonls", {
 	},
 })
 
+vim.lsp.config("clangd", {
+	capabilities = require("blink.cmp").get_lsp_capabilities(),
+})
+
 vim.lsp.enable({
+	"clangd",
 	"lua_ls",
 	"cssls",
 	"tsc",
@@ -38,6 +43,19 @@ if vim.lsp.config and vim.lsp.config.biome then
 end
 
 local map = vim.keymap.set
+
+vim.api.nvim_create_autocmd("LspAttach", {
+	group = vim.api.nvim_create_augroup("ClangdMappings", { clear = true }),
+	callback = function(ev)
+		local client = vim.lsp.get_client_by_id(ev.data.client_id)
+		if client and client.name == "clangd" then
+			map("n", "<leader>ch", "<cmd>LspClangdSwitchSourceHeader<CR>", {
+				buffer = ev.buf,
+				desc = "Switch between source and header",
+			})
+		end
+	end,
+})
 
 map("n", "K", function()
 	vim.lsp.buf.hover()
@@ -142,6 +160,8 @@ require("mason").setup()
 require("mason-lspconfig").setup({ automatic_enable = { exclude = { "ts_ls" } } })
 require("mason-tool-installer").setup({
 	ensure_installed = {
+		"clangd",
+		"clang-format",
 		"lua_ls",
 		"cssls",
 		"tsc",

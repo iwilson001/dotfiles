@@ -2,6 +2,8 @@ require("conform").setup({
 	formatters_by_ft = {
 		-- figure out current file type w/ `:set filetype?`
 		lua = { "stylua" },
+		c = { "clang-format" },
+		cpp = { "clang-format" }, -- Neovim may detect .h files as C++.
 		javascript = { "biome", "prettierd", "prettier", stop_after_first = true },
 		typescript = { "biome", "prettierd", "prettier", stop_after_first = true },
 		typescriptreact = { "biome", "prettierd", "prettier", stop_after_first = true },
