@@ -19,6 +19,13 @@ require("conform").setup({
 })
 
 local lint = require("lint")
+
+-- for eslint_d which needs jiti
+vim.list_extend(lint.linters.eslint_d.args, {
+	"--flag",
+	"unstable_native_nodejs_ts_config",
+})
+
 lint.linters_by_ft = {
 	typescript = { "eslint_d" },
 	typescriptreact = { "eslint_d" },
