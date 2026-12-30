@@ -1,6 +1,7 @@
 require("options")
 require("buffer-management")
 require("console-log")
+require("sql-writes")
 require("packages")
 
 -- Set the theme early and let Oil replace netrw before the initial buffer.
