@@ -1,3 +1,5 @@
+gui:
+  useHunkModeInDiffView: false
 git:
   diffRenderers:
     - colorArg: always
