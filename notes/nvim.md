@@ -19,3 +19,7 @@ and compiler flags.
 - `:messages`
  - shows output from `print` in neovim
 - `vim.inspect` pretty prints tables
+
+## Temporarily bind caps lock to escape on thinkpad laptop keyboard
+
+hyprctl eval 'hl.device({ name = "at-translated-set-2-keyboard", kb_options = "caps:swapescape" })'
